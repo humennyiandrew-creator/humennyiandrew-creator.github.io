@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipDesk Studio</title>
+<link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="description" content="ClipDesk Studio: review short vertical clips and send approved ones to your own TikTok account as drafts.">
+<style>:root{--bg:#0e1226;--panel:#161b38;--line:#262c55;--fg:#e9eaf6;--mut:#a3a7c7;--acc:#7cdcff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,Segoe UI,Arial,sans-serif}
+a{color:var(--acc)}header{border-bottom:1px solid var(--line)}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+.bar{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-weight:700;font-size:18px;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav a{color:var(--mut);text-decoration:none}nav a:hover,nav a[aria-current]{color:var(--fg)}
+main{padding:40px 0 56px}h1{font-size:34px;line-height:1.2;margin:0 0 12px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:17px;margin:0 0 6px}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.hero img{width:120px;height:120px;border-radius:26px}
+.lead{color:var(--mut);font-size:18px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.card p{margin:0;color:var(--mut)}
+ol li,ul li{margin:6px 0}.mut{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-size:14px}footer a{margin-right:14px}</style></head><body>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="icon.png" alt="ClipDesk Studio icon">ClipDesk Studio</a><nav><a href="index.html" aria-current=page>Home</a><a href="features.html">Features</a><a href="support.html">Support</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><img src="icon.png" alt="ClipDesk Studio icon"><div>
+<h1>Short clips, reviewed by you, sent to TikTok as drafts</h1>
+<p class="lead">ClipDesk Studio is a desktop tool for a creator. It cuts short vertical clips from long videos the creator has the right to use, shows every clip for review, and sends only the approved ones to the creator's own TikTok account as drafts.</p></div></section>
+<h2>What you can do with it</h2>
+<div class="grid">
+<div class="card"><h3>Cut vertical clips</h3><p>Turn long recordings into 9:16 clips with captions, ready for short-form video.</p></div>
+<div class="card"><h3>Review every clip</h3><p>Nothing leaves the computer until the creator approves it. Skipped clips are never uploaded.</p></div>
+<div class="card"><h3>Send drafts to TikTok</h3><p>Approved clips go to the creator's TikTok inbox as drafts. The creator finishes and posts them in the TikTok app.</p></div>
+<div class="card"><h3>Keep a record</h3><p>After posting, ClipDesk Studio saves the link of the post so the creator can track what went out.</p></div>
+</div>
+<h2>How it works</h2>
+<ol><li>The creator connects their own TikTok account with TikTok Login Kit.</li>
+<li>ClipDesk Studio prepares clips and shows each one with its caption for approval.</li>
+<li>An approved clip is uploaded to the creator's TikTok inbox as a draft (Content Posting API, video.upload).</li>
+<li>The creator opens the TikTok app, edits the caption if they want, and posts it themselves.</li>
+<li>ClipDesk Studio reads the creator's latest videos (video.list) to record the link of the post.</li></ol>
+<h2>Who it is for</h2>
+<p>ClipDesk Studio is run by its owner on their own computer for the TikTok accounts they control. It is not sold and has no public sign-up. See <a href="features.html">Features</a> for details, <a href="support.html">Support</a> for help, and our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+</main>
+<footer><div class="wrap"><a href="index.html">Home</a><a href="features.html">Features</a><a href="support.html">Support</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><p>ClipDesk Studio &middot; Contact: <a href="mailto:barlumogha@gmail.com">barlumogha@gmail.com</a> &middot; Last updated 2 December 2026</p></div></footer>
+</body></html>
